@@ -1,15 +1,16 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MINUKK | Bridal Rentals &amp; Makeover Studio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --ivory: #FAF7F2;
       --gold: #C5A059;
       --gold-dark: #A8843E;
+      --gold-light: #E8CF96;
       --espresso: #2C2523;
       --muted: #6B5F5B;
       --blush: #F3E6E2;
@@ -26,84 +27,143 @@
       line-height: 1.6;
       overflow-x: hidden;
     }
-    h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; }
+    h1, h2, h3 { font-family: 'Bodoni Moda', serif; font-weight: 600; }
     a { color: inherit; text-decoration: none; }
 
-    /* FULL-SCREEN BLACK VIDEO HERO */
-    .hero-stage {
+    /* Top Fixed Brand Title */
+    .top-brand {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 60;
+      text-align: center;
+      padding: 16px 16px 10px;
+      pointer-events: none;
+    }
+    .top-brand .logo {
+      font-family: 'Bodoni Moda', serif;
+      font-size: clamp(28px, 4.5vw, 44px);
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-indent: 0.22em;
+      color: var(--gold);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.25);
+    }
+
+    /* SAMPLE 2: HORIZONTAL SEAM SPLIT REVEAL HERO */
+    .seam-track {
+      height: 190vh;
       position: relative;
-      width: 100%;
+      background: #0b0909;
+    }
+    .seam-sticky {
+      position: sticky;
+      top: 0;
       height: 100vh;
       height: 100dvh;
-      background: #000000;
+      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden;
+      background: var(--ivory);
     }
 
-    .hero-brand-behind {
+    .seam-half-top, .seam-half-bottom {
       position: absolute;
-      z-index: 1;
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 700;
-      font-size: clamp(64px, 19vw, 240px);
-      letter-spacing: 0.14em;
-      text-indent: 0.14em;
-      color: rgba(197, 160, 89, 0.55);
+      left: 0; right: 0;
+      height: 50%;
+      background: #0a0909;
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      will-change: transform;
+    }
+    .seam-half-top {
+      top: 0;
+      align-items: flex-end;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--gold);
+    }
+    .seam-half-bottom {
+      bottom: 0;
+      align-items: flex-start;
+      padding-top: 18px;
+      border-top: 1px solid var(--gold);
+    }
+    .seam-word {
+      font-family: 'Bodoni Moda', serif;
+      font-size: clamp(22px, 4vw, 34px);
+      letter-spacing: 0.28em;
+      text-indent: 0.28em;
+      color: var(--gold-light);
+    }
+    .scroll-cue {
+      position: absolute;
+      bottom: 26px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 12;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(250, 247, 242, 0.6);
       pointer-events: none;
-      white-space: nowrap;
-      line-height: 1;
     }
 
-    .hero-video {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      mix-blend-mode: screen;
-      display: block;
-    }
-
-    @media (max-width: 760px) {
-      .hero-video {
-        object-fit: contain;
-      }
-    }
-
-    /* Rest of the Simple Website Below the Hero */
+    /* Revealed Hero Content Inside Seam */
     .container {
       max-width: 980px;
       margin: 0 auto;
       padding: 0 24px;
     }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      background: rgba(250, 247, 242, 0.95);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav {
-      display: flex;
-      justify-content: space-between;
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
       align-items: center;
-      height: 70px;
+      padding-top: 40px;
     }
-    .logo {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 26px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 12px;
     }
+    .hero-grid h1 {
+      font-size: clamp(32px, 4.2vw, 48px);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .hero-grid p {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 26px;
+      max-width: 440px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .hero-img {
+      background: var(--white);
+      padding: 10px;
+      border: 1px solid var(--gold);
+    }
+    .hero-img img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      display: block;
+    }
+
     .btn {
       display: inline-block;
       background: var(--gold);
       color: var(--white);
-      padding: 11px 22px;
+      padding: 12px 24px;
       border-radius: 4px;
       font-size: 13px;
       font-weight: 600;
@@ -113,7 +173,7 @@
       display: inline-block;
       border: 1px solid var(--espresso);
       color: var(--espresso);
-      padding: 11px 22px;
+      padding: 12px 24px;
       border-radius: 4px;
       font-size: 13px;
       font-weight: 600;
@@ -122,6 +182,7 @@
     }
     .btn-outline:hover { background: var(--blush); }
 
+    /* Sections */
     .section { padding: 64px 0; }
     .section-title {
       font-size: 34px;
@@ -157,10 +218,7 @@
       padding: 8px;
       border: 1px solid var(--border);
     }
-    .photo-wrap {
-      overflow: hidden;
-      height: 260px;
-    }
+    .photo-wrap { overflow: hidden; height: 260px; }
     .photo-wrap img {
       width: 100%;
       height: 100%;
@@ -204,28 +262,48 @@
     }
 
     @media (max-width: 760px) {
-      .services-grid, .gallery-grid { grid-template-columns: 1fr; }
+      .hero-grid, .services-grid, .gallery-grid { grid-template-columns: 1fr; }
+      .hero-grid { gap: 20px; text-align: center; }
+      .hero-actions { justify-content: center; }
+      .hero-img img { height: 240px; }
       .contact-box { padding: 26px 20px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- FULL-SCREEN BLACK VIDEO HERO -->
-  <section class="hero-stage" aria-label="MINUKK Hero">
-    <div class="hero-brand-behind">MINUKK</div>
-    <video class="hero-video" autoplay loop muted playsinline>
-      <source src="hero.mp4" type="video/mp4">
-    </video>
-  </section>
+  <!-- TOP BRAND TITLE -->
+  <div class="top-brand">
+    <div class="logo">MINUKK</div>
+  </div>
 
-  <!-- STICKY NAVIGATION -->
-  <header>
-    <div class="container nav">
-      <a href="#" class="logo">MINUKK</a>
-      <a href="https://wa.me/917356738601" target="_blank" class="btn">Book on WhatsApp</a>
+  <!-- SAMPLE 2: HORIZONTAL SEAM SPLIT REVEAL -->
+  <div class="seam-track" id="seamTrack">
+    <div class="seam-sticky">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Bridal Rentals &amp; Makeover Studio • Adimali</span>
+          <h1>Timeless Bridal Elegance for Your Special Day.</h1>
+          <p>Designer bridal lehengas, gowns, bespoke makeovers, photography, and event management under one roof.</p>
+          <div class="hero-actions">
+            <a href="https://wa.me/917356738601" target="_blank" class="btn">Book via WhatsApp</a>
+            <a href="#services" class="btn-outline">Our Services</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="https://minukkstudio.github.io/IMG_0198.webp" alt="MINUKK Bridal Studio">
+        </div>
+      </div>
+
+      <div class="seam-half-top" id="seamTop">
+        <div class="seam-word">BRIDAL</div>
+      </div>
+      <div class="seam-half-bottom" id="seamBot">
+        <div class="seam-word">STUDIO</div>
+      </div>
+      <div class="scroll-cue" id="scrollCue">Scroll to open &darr;</div>
     </div>
-  </header>
+  </div>
 
   <!-- SERVICES -->
   <section class="section" id="services">
@@ -259,19 +337,19 @@
       <div class="gallery-grid">
         <div class="photo-box">
           <div class="photo-wrap">
-            <img src="IMG_0198.webp" alt="Bridal Makeover">
+            <img src="https://minukkstudio.github.io/IMG_0198.webp" alt="Bridal Makeover">
           </div>
           <div class="photo-cap">Bridal &amp; Party Makeover</div>
         </div>
         <div class="photo-box">
           <div class="photo-wrap">
-            <img src="IMG_9979_Original.jpeg" alt="Lehenga Rentals">
+            <img src="https://minukkstudio.github.io/IMG_9979_Original.jpeg" alt="Lehenga Rentals">
           </div>
           <div class="photo-cap">Lehenga &amp; Gown Rentals</div>
         </div>
         <div class="photo-box">
           <div class="photo-wrap">
-            <img src="IMG_0112.jpeg" alt="Photography &amp; Events">
+            <img src="https://minukkstudio.github.io/IMG_0112.jpeg" alt="Photography &amp; Events">
           </div>
           <div class="photo-cap">Photography &amp; Events</div>
         </div>
@@ -301,6 +379,25 @@
   <footer>
     &copy; 2026 MINUKK Bridal Rentals &amp; Makeover Studio &bull; Adimali, Kerala
   </footer>
+
+  <script>
+    const seamTrack = document.getElementById('seamTrack');
+    const seamTop = document.getElementById('seamTop');
+    const seamBot = document.getElementById('seamBot');
+    const scrollCue = document.getElementById('scrollCue');
+
+    function updateSeam() {
+      const rect = seamTrack.getBoundingClientRect();
+      const total = seamTrack.offsetHeight - window.innerHeight;
+      const p = Math.min(1, Math.max(0, -rect.top / total));
+      seamTop.style.transform = `translateY(${-p * 100}%)`;
+      seamBot.style.transform = `translateY(${p * 100}%)`;
+      scrollCue.style.opacity = Math.max(0, 1 - p * 4);
+    }
+
+    window.addEventListener('scroll', () => requestAnimationFrame(updateSeam), { passive: true });
+    updateSeam();
+  </script>
 
 </body>
 </html>
