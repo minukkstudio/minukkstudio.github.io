@@ -1,407 +1,406 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MINUKK | Bridal Rentals &amp; Makeover Studio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --ivory: #FAF7F2;
-      --gold: #C5A059;
-      --gold-dark: #A8843E;
-      --gold-light: #E8CF96;
-      --espresso: #2C2523;
-      --muted: #6B5F5B;
-      --blush: #F3E6E2;
-      --white: #FFFFFF;
-      --border: rgba(197, 160, 89, 0.3);
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MINUKK | Bridal Rentals & Makeover Studio, Adimali</title>
+<meta name="description" content="Bridal lehenga & gown rentals, HD and airbrush bridal makeup, wedding photography and event management in Adimali, Kerala.">
+<meta property="og:title" content="MINUKK | Bridal Rentals & Makeover Studio">
+<meta property="og:description" content="Designer bridal rentals, makeovers, photography and events under one roof in Adimali, Kerala.">
+<meta property="og:image" content="https://minukkstudio.github.io/IMG_0198.webp">
+<meta name="theme-color" content="#2a0a12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#2a0a12; --wine-2:#3d1019; --wine-3:#561826;
+  --gold:#d9a84e; --gold-2:#f0c977;
+  --ivory:#f7efe3; --ivory-2:#efe2cf;
+  --ink:#2a1a14; --muted:#8a7468;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Manrope',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--wine);color:var(--ivory);font-family:var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+em{font-style:italic;color:var(--gold)}
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background: var(--ivory);
-      color: var(--espresso);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-    h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; }
-    a { color: inherit; text-decoration: none; }
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(16px,4vw,48px);transition:background .4s,backdrop-filter .4s,padding .4s}
+.nav.scrolled{background:rgba(42,10,18,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-top:12px;padding-bottom:12px}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.7rem;letter-spacing:.18em;display:flex;align-items:center;gap:10px}
+.logo svg{width:26px;height:26px;color:var(--gold)}
+.nav-links{display:flex;gap:28px;font-size:.88rem;font-weight:500;opacity:.9}
+.nav-links a{position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:0;background:var(--gold);transition:width .3s}
+.nav-links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:.9rem;transition:transform .25s,background .25s,box-shadow .25s;cursor:pointer;border:0;font-family:var(--sans)}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--wine)}
+.btn-gold:hover{background:var(--gold-2);box-shadow:0 10px 30px -10px rgba(217,168,78,.7)}
+.btn-ghost{border:1px solid rgba(247,239,227,.35);color:var(--ivory);background:transparent}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn-sm{padding:9px 18px;font-size:.82rem}
+@media (max-width:820px){.nav-links{display:none}}
 
-    /* Fixed MINUKK Top Brand */
-    .top-brand {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 60;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 14px 24px;
-      background: rgba(12, 10, 10, 0.72);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid rgba(197, 160, 89, 0.25);
-    }
-    .top-brand .logo {
-      font-family: 'Bodoni Moda', 'Cormorant Garamond', serif;
-      font-size: clamp(24px, 3.5vw, 32px);
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      color: var(--gold-light);
-    }
-    .btn {
-      display: inline-block;
-      background: var(--gold);
-      color: var(--white);
-      padding: 10px 20px;
-      border-radius: 4px;
-      font-size: 13px;
-      font-weight: 600;
-    }
-    .btn:hover { background: var(--gold-dark); }
-    .btn-outline {
-      display: inline-block;
-      border: 1px solid var(--espresso);
-      color: var(--espresso);
-      padding: 11px 22px;
-      border-radius: 4px;
-      font-size: 13px;
-      font-weight: 600;
-      background: transparent;
-      cursor: pointer;
-    }
-    .btn-outline:hover { background: var(--blush); }
+/* HERO */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:110px clamp(16px,5vw,72px) 60px;position:relative;overflow:hidden;
+  background:radial-gradient(ellipse 70% 60% at 70% 50%,var(--wine-3) 0%,var(--wine) 70%)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.8rem,6.6vw,5.8rem);line-height:.98;margin:22px 0 24px;letter-spacing:-.01em}
+.hero p.lead{max-width:440px;font-size:1.05rem;line-height:1.65;opacity:.78}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.hero-art{position:relative;height:min(78vh,640px)}
+.hero-art .frame{position:absolute;inset:0 0 0 8%;border-radius:220px 220px 24px 24px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.7);border:1px solid rgba(217,168,78,.35)}
+.hero-art .frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:breathe 9s ease-in-out infinite alternate}
+.hero-art .ring{position:absolute;left:0;bottom:10%;width:120px;height:120px;border-radius:50%;background:var(--gold);color:var(--wine);display:grid;place-items:center;text-align:center;font-family:var(--serif);font-weight:700;font-size:1rem;line-height:1.1;animation:spin 18s linear infinite;box-shadow:0 20px 40px -10px rgba(0,0,0,.5)}
+.ring span{animation:spin 18s linear infinite reverse;display:block}
+@keyframes breathe{to{transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;opacity:.6;display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll-hint i{width:1px;height:38px;background:linear-gradient(var(--gold),transparent);animation:drip 1.8s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.in{opacity:0;transform:translateY(26px);animation:rise 1s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;padding-top:96px;gap:28px}
+  .hero-art{height:44vh;order:-1}
+  .hero-art .frame{inset:0}
+  .hero-art .ring{width:92px;height:92px;font-size:.85rem;left:-6px}
+  .scroll-hint{display:none}
+}
 
-    /* Sample 2: Horizontal Seam Split Reveal Hero */
-    .seam-track {
-      height: 185vh;
-      position: relative;
-      background: #0c0a0a;
-    }
-    .seam-sticky {
-      position: sticky;
-      top: 0;
-      height: 100vh;
-      height: 100dvh;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--ivory);
-    }
-    .hero-revealed {
-      display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 40px;
-      align-items: center;
-      max-width: 980px;
-      width: 100%;
-      padding: 80px 24px 24px;
-    }
-    .eyebrow {
-      font-size: 11px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-dark);
-      font-weight: 600;
-      display: block;
-      margin-bottom: 12px;
-    }
-    .hero-revealed h1 {
-      font-family: 'Bodoni Moda', 'Cormorant Garamond', serif;
-      font-size: clamp(34px, 4.4vw, 50px);
-      line-height: 1.1;
-      margin-bottom: 14px;
-      color: var(--espresso);
-    }
-    .hero-revealed p {
-      font-size: 15px;
-      color: var(--muted);
-      margin-bottom: 24px;
-      max-width: 440px;
-    }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .hero-img {
-      background: var(--white);
-      padding: 10px;
-      border: 1px solid var(--gold);
-    }
-    .hero-img img {
-      width: 100%;
-      height: 390px;
-      object-fit: cover;
-      display: block;
-    }
+/* STORY */
+.story{height:480vh;position:relative;background:var(--wine)}
+.story-stage{position:sticky;top:0;height:100svh;overflow:hidden}
+.story-img{position:absolute;inset:0;opacity:0;transition:opacity .8s ease}
+.story-img.active{opacity:1}
+.story-img img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.story-stage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,10,18,.92) 0%,rgba(42,10,18,.55) 38%,rgba(42,10,18,.1) 70%),linear-gradient(0deg,rgba(42,10,18,.7),transparent 40%);pointer-events:none}
+.story-ui{position:absolute;inset:0;z-index:2;padding:110px clamp(16px,5vw,72px) 48px;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}
+.story-progress{width:min(260px,60vw);height:2px;background:rgba(247,239,227,.2);border-radius:2px;position:relative}
+.story-progress b{position:absolute;inset:0 auto 0 0;width:0;background:var(--gold);border-radius:2px}
+.story-progress b::after{content:"";position:absolute;right:-5px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(217,168,78,.25)}
+.story-count{margin-top:14px;font-size:.75rem;letter-spacing:.25em;color:var(--gold);font-weight:600}
+.story-steps{position:relative;height:200px;max-width:420px}
+.story-step{position:absolute;inset:auto 0 0 0;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.story-step.active{opacity:1;transform:none}
+.story-step h3{font-family:var(--serif);font-size:clamp(2.4rem,5vw,4rem);font-weight:600;line-height:1}
+.story-step p{margin-top:14px;line-height:1.6;opacity:.82;font-size:1rem}
+.story-title{position:absolute;right:clamp(16px,5vw,72px);top:110px;z-index:2;font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,7vw,6rem);line-height:.92;text-align:right;text-shadow:0 6px 30px rgba(0,0,0,.45);transition:opacity .3s}
+.story-title em{display:block}
+@media (max-width:820px){
+  .story-stage::after{background:linear-gradient(0deg,rgba(42,10,18,.95) 0%,rgba(42,10,18,.4) 50%,rgba(42,10,18,.25) 100%)}
+  .story-title{top:auto;bottom:46%;right:16px}
+  .story-steps{height:170px}
+}
 
-    .seam-half-top, .seam-half-bottom {
-      position: absolute;
-      left: 0; right: 0;
-      height: 50%;
-      background: #0c0a0a;
-      z-index: 20;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      will-change: transform;
-      pointer-events: none;
-    }
-    .seam-half-top {
-      top: 0;
-      align-items: flex-end;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--gold);
-    }
-    .seam-half-bottom {
-      bottom: 0;
-      align-items: flex-start;
-      padding-top: 18px;
-      border-top: 1px solid var(--gold);
-      flex-direction: column;
-      align-items: center;
-    }
-    .seam-word {
-      font-family: 'Bodoni Moda', 'Cormorant Garamond', serif;
-      font-size: clamp(26px, 5vw, 42px);
-      letter-spacing: 0.28em;
-      text-indent: 0.28em;
-      color: var(--gold-light);
-    }
-    .scroll-cue {
-      margin-top: 22px;
-      font-size: 11px;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: rgba(250, 247, 242, 0.55);
-    }
+/* SERVICES */
+.services{background:var(--ivory);color:var(--ink);padding:110px clamp(16px,5vw,72px);position:relative;overflow:hidden}
+.services::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;border:1px solid var(--ivory-2);right:-160px;top:-160px}
+.sec-head{text-align:center;max-width:620px;margin:0 auto 60px}
+.sec-head .eyebrow{color:var(--wine-3)}
+.sec-head .eyebrow::before{background:var(--wine-3)}
+.sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(2.4rem,5vw,4rem);line-height:1;margin:16px 0 14px;color:var(--wine)}
+.sec-head h2 em{color:#b07d2a}
+.sec-head p{color:var(--muted);line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1200px;margin:0 auto}
+.card{background:#fff;border-radius:22px;padding:28px 24px 24px;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--ivory-2),0 18px 40px -26px rgba(42,10,18,.35);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card:hover{transform:translateY(-8px) rotate(-.4deg);box-shadow:0 30px 60px -28px rgba(42,10,18,.45)}
+.card .ic{width:58px;height:58px;border-radius:16px;background:var(--wine);color:var(--gold);display:grid;place-items:center;margin-bottom:22px}
+.card .ic svg{width:28px;height:28px}
+.card .tag{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:#b07d2a;font-weight:700}
+.card h3{font-family:var(--serif);font-size:1.65rem;font-weight:700;line-height:1.05;margin:8px 0 10px;color:var(--wine)}
+.card p{font-size:.92rem;line-height:1.6;color:var(--muted);flex:1}
+.card .chips{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}
+.card .chips span{font-size:.72rem;background:var(--ivory);padding:5px 10px;border-radius:99px;color:var(--wine-3);font-weight:600}
+.card .btn{justify-content:center;background:var(--wine);color:var(--ivory)}
+.card .btn:hover{background:var(--wine-3)}
+@media (max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.cards{grid-template-columns:1fr}}
 
-    /* Sections Below */
-    .container {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-    .section { padding: 64px 0; }
-    .section-title {
-      font-size: 34px;
-      text-align: center;
-      margin-bottom: 34px;
-    }
+/* ABOUT */
+.about{background:var(--gold);color:var(--wine);padding:110px clamp(16px,5vw,72px);display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center;position:relative;overflow:hidden}
+.about .pic{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(42,10,18,.6);transform:rotate(-2deg)}
+.about .pic img{width:100%;height:100%;object-fit:cover}
+.about h2{font-family:var(--serif);font-weight:700;font-size:clamp(2.8rem,6vw,5rem);line-height:.95}
+.about h2 em{color:var(--ivory)}
+.about .intro{margin:22px 0 36px;line-height:1.7;max-width:520px;font-size:1.02rem;opacity:.85}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px}
+.feat{display:flex;gap:14px;align-items:flex-start}
+.feat i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--wine);color:var(--gold);display:grid;place-items:center}
+.feat i svg{width:20px;height:20px}
+.feat small{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7;font-weight:700}
+.feat b{font-family:var(--serif);font-size:1.3rem;font-weight:700}
+@media (max-width:820px){.about{grid-template-columns:1fr;gap:40px}.about .pic{max-width:420px}}
+@media (max-width:420px){.feats{grid-template-columns:1fr}}
 
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
-    .card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      padding: 26px;
-    }
-    .card h3 { font-size: 24px; margin-bottom: 6px; }
-    .card p { font-size: 14px; color: var(--muted); }
+/* GALLERY */
+.gallery{padding:110px 0 90px;background:var(--wine)}
+.gallery .sec-head .eyebrow{color:var(--gold)}
+.gallery .sec-head .eyebrow::before{background:var(--gold)}
+.gallery .sec-head h2{color:var(--ivory)}
+.gallery .sec-head h2 em{color:var(--gold)}
+.gallery .sec-head p{color:rgba(247,239,227,.65)}
+.g-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px;padding:0 clamp(16px,5vw,72px);max-width:1300px;margin:0 auto}
+.g-item{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:3/4}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.g-item:hover img{transform:scale(1.07)}
+.g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 20px 18px;background:linear-gradient(transparent,rgba(42,10,18,.9));font-family:var(--serif);font-size:1.4rem;font-weight:600}
+.g-cta{text-align:center;margin-top:44px}
+@media (max-width:820px){.g-grid{grid-template-columns:1fr 1fr}.g-item:first-child{grid-column:span 2;aspect-ratio:4/3}}
 
-    .gallery-section {
-      background: var(--blush);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-    .photo-box {
-      background: var(--white);
-      padding: 8px;
-      border: 1px solid var(--border);
-    }
-    .photo-wrap {
-      overflow: hidden;
-      height: 260px;
-    }
-    .photo-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.45s ease;
-    }
-    .photo-box:hover img { transform: scale(1.05); }
-    .photo-cap {
-      text-align: center;
-      font-size: 12px;
-      color: var(--muted);
-      padding: 10px 4px 4px;
-    }
-    .center-cta { text-align: center; margin-top: 30px; }
+/* VISIT / FOOTER */
+.visit{background:var(--wine-2);padding:100px clamp(16px,5vw,72px) 40px;position:relative;overflow:hidden}
+.visit-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:50px;max-width:1200px;margin:0 auto}
+.visit h2{font-family:var(--serif);font-size:clamp(2.6rem,5.5vw,4.4rem);font-weight:700;line-height:.95}
+.visit .big p{margin:18px 0 28px;opacity:.75;line-height:1.6;max-width:380px}
+.visit h4{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.visit .col p,.visit .col a{display:block;line-height:1.75;opacity:.85;font-size:.95rem}
+.visit .col a:hover{color:var(--gold);opacity:1}
+.visit .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.foot{max-width:1200px;margin:70px auto 0;padding-top:26px;border-top:1px solid rgba(247,239,227,.12);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.8rem;opacity:.6}
+.giant{font-family:var(--serif);font-weight:700;font-size:clamp(3.5rem,17vw,15rem);letter-spacing:.04em;white-space:nowrap;overflow:hidden;line-height:.8;text-align:center;margin-top:50px;color:transparent;-webkit-text-stroke:1px rgba(217,168,78,.35);user-select:none}
+@media (max-width:820px){.visit-grid{grid-template-columns:1fr;gap:36px}}
 
-    .contact-box {
-      background: var(--white);
-      border: 1px solid var(--border);
-      padding: 36px;
-      max-width: 680px;
-      margin: 0 auto;
-      text-align: center;
-    }
-    .contact-box p { font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
-    .contact-box strong { color: var(--espresso); }
-    .contact-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 22px;
-    }
+/* FLOATING WHATSAPP */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.5);transition:transform .25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
 
-    footer {
-      background: var(--espresso);
-      color: #D5CCC6;
-      text-align: center;
-      padding: 28px 20px;
-      font-size: 12.5px;
-    }
+/* REVEAL ON SCROLL */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.show{opacity:1;transform:none}
+.rv.d2{transition-delay:.12s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.36s}
 
-    @media (max-width: 760px) {
-      .hero-revealed { grid-template-columns: 1fr; gap: 20px; padding-top: 76px; }
-      .hero-img img { height: 240px; }
-      .services-grid, .gallery-grid { grid-template-columns: 1fr; }
-      .contact-box { padding: 26px 20px; }
-    }
-  </style>
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--ivory);color:var(--wine);padding:10px 18px;border-radius:99px;font-size:.85rem;font-weight:600;opacity:0;transition:.3s;z-index:70;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .in,.rv{opacity:1;transform:none}
+}
+</style>
 </head>
 <body>
 
-  <!-- FIXED MINUKK HEADER -->
-  <header class="top-brand">
-    <a href="#" class="logo">MINUKK</a>
-    <a href="https://wa.me/917356738601" target="_blank" class="btn">Book on WhatsApp</a>
-  </header>
+<header class="nav" id="nav">
+  <a href="#top" class="logo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l2.2 4.6L19 8.3l-3.5 3.4.8 4.8L12 14.2l-4.3 2.3.8-4.8L5 8.3l4.8-.7z"/></svg>
+    MINUKK
+  </a>
+  <nav class="nav-links">
+    <a href="#journey">The Journey</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn-gold btn-sm wa-link" data-msg="Hi MINUKK, I'd like to book an appointment." href="https://wa.me/917356738601">Book now</a>
+</header>
 
-  <!-- HORIZONTAL SEAM SPLIT REVEAL HERO -->
-  <div class="seam-track" id="seamTrack">
-    <div class="seam-sticky">
-      <div class="hero-revealed">
-        <div>
-          <span class="eyebrow">Bridal Rentals &amp; Makeover Studio • Adimali</span>
-          <h1>Timeless Bridal Elegance for Your Special Day.</h1>
-          <p>Designer bridal lehengas, gowns, bespoke makeovers, photography, and event management under one roof.</p>
-          <div class="hero-actions">
-            <a href="https://wa.me/917356738601" target="_blank" class="btn">Book via WhatsApp</a>
-            <a href="#services" class="btn-outline">Our Services</a>
-          </div>
-        </div>
-        <div class="hero-img">
-          <img src="https://minukkstudio.github.io/IMG_0198.webp" alt="MINUKK Bridal Studio">
-        </div>
-      </div>
+<section class="hero" id="top">
+  <div>
+    <span class="eyebrow in d1">Bridal Studio · Adimali, Kerala</span>
+    <h1 class="in d2">Timeless bridal <em>elegance</em> for your day.</h1>
+    <p class="lead in d3">Designer lehengas and gowns, bespoke makeovers, photography and event management, all under one roof.</p>
+    <div class="hero-ctas in d4">
+      <a class="btn btn-gold wa-link" data-msg="Hi MINUKK, I'd like to book a bridal appointment." href="https://wa.me/917356738601">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.200 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>
+        Book via WhatsApp</a>
+      <a class="btn btn-ghost" href="#journey">See the journey ↓</a>
+    </div>
+  </div>
+  <div class="hero-art in d3">
+    <div class="frame"><img src="https://minukkstudio.github.io/IMG_0198.webp" alt="Bride styled at MINUKK studio" fetchpriority="high"></div>
+    <div class="ring"><span>Bridal<br>Studio<br>✦</span></div>
+  </div>
+  <div class="scroll-hint">Scroll<i></i></div>
+</section>
 
-      <div class="seam-half-top" id="seamTop">
-        <div class="seam-word">BRIDAL</div>
+<section class="story" id="journey">
+  <div class="story-stage">
+    <div class="story-img active"><img src="https://minukkstudio.github.io/IMG_9979_Original.jpeg" alt="Designer bridal lehenga" loading="lazy"></div>
+    <div class="story-img"><img src="https://minukkstudio.github.io/IMG_0198.webp" alt="Bridal makeover" loading="lazy" style="object-position:center 30%"></div>
+    <div class="story-img"><img src="https://minukkstudio.github.io/IMG_0112.jpeg" alt="Wedding photography" loading="lazy"></div>
+    <div class="story-img"><img src="https://minukkstudio.github.io/IMG_0112.jpeg" alt="Wedding celebration" loading="lazy" style="object-position:center 80%"></div>
+
+    <h2 class="story-title" id="storyTitle">From dream<em>to day</em></h2>
+
+    <div class="story-ui">
+      <div>
+        <div class="story-progress"><b id="storyBar"></b></div>
+        <div class="story-count" id="storyCount">01 / 04</div>
       </div>
-      <div class="seam-half-bottom" id="seamBot">
-        <div class="seam-word">STUDIO</div>
-        <div class="scroll-cue">Scroll to open &darr;</div>
+      <div class="story-steps">
+        <div class="story-step active"><h3>Choose</h3><p>Try on handpicked designer lehengas, reception gowns and jewellery sets, with custom fitting made for you.</p></div>
+        <div class="story-step"><h3>Transform</h3><p>HD and airbrush bridal makeup, hairstyling and saree draping, tailored to your look and your light.</p></div>
+        <div class="story-step"><h3>Capture</h3><p>Candid photography, cinematic wedding films and pre-wedding shoots that hold every moment.</p></div>
+        <div class="story-step"><h3>Celebrate</h3><p>Planning, stage décor and on-the-day coordination, so all you have to do is enjoy it.</p></div>
       </div>
     </div>
   </div>
+</section>
 
-  <!-- OUR SERVICES -->
-  <section class="section" id="services">
-    <div class="container">
-      <h2 class="section-title">Our Services</h2>
-      <div class="services-grid">
-        <div class="card">
-          <h3>Bridal Lehenga &amp; Gowns Rentals</h3>
-          <p>Handpicked designer bridal lehengas, reception gowns, and jewelry sets with custom fitting.</p>
-        </div>
-        <div class="card">
-          <h3>Bridal &amp; Party Makeover</h3>
-          <p>HD and airbrush bridal makeup, hairstyling, and saree draping tailored to your look.</p>
-        </div>
-        <div class="card">
-          <h3>Photography &amp; Videography</h3>
-          <p>Candid wedding photography, cinematic films, and pre-wedding shoots to capture every moment.</p>
-        </div>
-        <div class="card">
-          <h3>Event Management</h3>
-          <p>Complete wedding planning, stage decor, and coordination for a stress-free celebration.</p>
-        </div>
+<section class="services" id="services">
+  <div class="sec-head rv">
+    <span class="eyebrow">What we do</span>
+    <h2>Pick your <em>perfect</em> look</h2>
+    <p>Everything a bride needs, in one studio. Tap any service to enquire on WhatsApp.</p>
+  </div>
+  <div class="cards">
+    <article class="card rv">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3l3 3 3-3M8 4L5 9l3 1v11h8V10l3-1-3-5"/></svg></div>
+      <span class="tag">Rentals</span>
+      <h3>Lehengas &amp; Gowns</h3>
+      <p>Handpicked designer bridal lehengas, reception gowns and jewellery sets.</p>
+      <div class="chips"><span>Custom fitting</span><span>Jewellery</span></div>
+      <a class="btn wa-link" data-msg="Hi MINUKK, I'd like to see your bridal lehenga & gown rentals." href="https://wa.me/917356738601">Enquire →</a>
+    </article>
+    <article class="card rv d2">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3l7 7-9 9H5v-7z"/><path d="M11 6l7 7"/></svg></div>
+      <span class="tag">Makeover</span>
+      <h3>Bridal &amp; Party Makeup</h3>
+      <p>HD and airbrush bridal makeup, hairstyling and saree draping.</p>
+      <div class="chips"><span>HD</span><span>Airbrush</span><span>Draping</span></div>
+      <a class="btn wa-link" data-msg="Hi MINUKK, I'd like to book a bridal makeover." href="https://wa.me/917356738601">Enquire →</a>
+    </article>
+    <article class="card rv d3">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="4"/></svg></div>
+      <span class="tag">Photo &amp; Film</span>
+      <h3>Photography &amp; Video</h3>
+      <p>Candid wedding photography, cinematic films and pre-wedding shoots.</p>
+      <div class="chips"><span>Candid</span><span>Cinematic</span><span>Pre-wedding</span></div>
+      <a class="btn wa-link" data-msg="Hi MINUKK, I'd like to know about wedding photography & videography." href="https://wa.me/917356738601">Enquire →</a>
+    </article>
+    <article class="card rv d4">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M5 6l2 2M19 6l-2 2"/><path d="M4 21h16M6 21V12h12v9M9 12V9h6v3"/></svg></div>
+      <span class="tag">Events</span>
+      <h3>Event Management</h3>
+      <p>Complete wedding planning, stage décor and coordination.</p>
+      <div class="chips"><span>Planning</span><span>Stage décor</span></div>
+      <a class="btn wa-link" data-msg="Hi MINUKK, I'd like help planning my wedding event." href="https://wa.me/917356738601">Enquire →</a>
+    </article>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="pic rv"><img src="https://minukkstudio.github.io/IMG_9979_Original.jpeg" alt="MINUKK bridal collection" loading="lazy"></div>
+  <div>
+    <h2 class="rv">This is <em>MINUKK.</em></h2>
+    <p class="intro rv d2">A bridal studio in the heart of Adimali, where your outfit, your makeover, your photographs and your celebration all come together under one roof, so your day feels effortless from the first fitting to the last photo.</p>
+    <div class="feats">
+      <div class="feat rv d2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><div><small>Based in</small><b>Adimali, Kerala</b></div></div>
+      <div class="feat rv d3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.2 4.6L19 8.3l-3.5 3.4.8 4.8L12 14.2l-4.3 2.3.8-4.8L5 8.3l4.8-.7z"/></svg></i><div><small>Collection</small><b>Designer bridal wear</b></div></div>
+      <div class="feat rv d3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3l7 7-9 9H5v-7z"/></svg></i><div><small>Makeover</small><b>HD &amp; airbrush</b></div></div>
+      <div class="feat rv d4"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7v10H3z"/></svg></i><div><small>Everything</small><b>Under one roof</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="work">
+  <div class="sec-head rv">
+    <span class="eyebrow">Our work</span>
+    <h2>Brides we've <em>dressed</em></h2>
+    <p>A few favourites from the studio. There's lots more on Instagram.</p>
+  </div>
+  <div class="g-grid">
+    <figure class="g-item rv"><img src="https://minukkstudio.github.io/IMG_0198.webp" alt="Bridal makeover" loading="lazy"><figcaption>Bridal &amp; Party Makeover</figcaption></figure>
+    <figure class="g-item rv d2"><img src="https://minukkstudio.github.io/IMG_9979_Original.jpeg" alt="Lehenga rentals" loading="lazy"><figcaption>Lehenga &amp; Gown Rentals</figcaption></figure>
+    <figure class="g-item rv d3"><img src="https://minukkstudio.github.io/IMG_0112.jpeg" alt="Photography and events" loading="lazy"><figcaption>Photography &amp; Events</figcaption></figure>
+  </div>
+  <div class="g-cta rv"><a class="btn btn-ghost" href="https://instagram.com/minukk___" target="_blank" rel="noopener">See more on Instagram · @minukk___</a></div>
+</section>
+
+<footer class="visit" id="visit">
+  <div class="visit-grid">
+    <div class="big rv">
+      <h2>Come say <em>hello.</em></h2>
+      <p>Drop by for a trial, a fitting or just a chat about your big day.</p>
+      <div class="actions">
+        <a class="btn btn-gold wa-link" data-msg="Hi MINUKK, I'd like to visit the studio." href="https://wa.me/917356738601">Book on WhatsApp</a>
+        <a class="btn btn-ghost" href="https://maps.app.goo.gl/4jEcpfCuLtAKkgKNA?g_st=ic" target="_blank" rel="noopener">Get directions</a>
       </div>
     </div>
-  </section>
-
-  <!-- OUR WORK GALLERY -->
-  <section class="section gallery-section" id="gallery">
-    <div class="container">
-      <h2 class="section-title">Our Work</h2>
-      <div class="gallery-grid">
-        <div class="photo-box">
-          <div class="photo-wrap">
-            <img src="https://minukkstudio.github.io/IMG_0198.webp" alt="Bridal Makeover">
-          </div>
-          <div class="photo-cap">Bridal &amp; Party Makeover</div>
-        </div>
-        <div class="photo-box">
-          <div class="photo-wrap">
-            <img src="https://minukkstudio.github.io/IMG_9979_Original.jpeg" alt="Lehenga Rentals">
-          </div>
-          <div class="photo-cap">Lehenga &amp; Gown Rentals</div>
-        </div>
-        <div class="photo-box">
-          <div class="photo-wrap">
-            <img src="https://minukkstudio.github.io/IMG_0112.jpeg" alt="Photography &amp; Events">
-          </div>
-          <div class="photo-cap">Photography &amp; Events</div>
-        </div>
-      </div>
-      <div class="center-cta">
-        <a href="https://instagram.com/minukk___" target="_blank" class="btn-outline">See More on Instagram (@minukk___)</a>
-      </div>
+    <div class="col rv d2">
+      <h4>Address</h4>
+      <p>1st Floor, AIM Complex,<br>Vivekanandha Road,<br>Opp. Police Station,<br>Adimali, Kerala</p>
     </div>
-  </section>
-
-  <!-- VISIT US -->
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="contact-box">
-        <h2 class="section-title" style="margin-bottom: 16px;">Visit Us</h2>
-        <p><strong>Address:</strong> 1st Floor, AIM Complex, Vivekanandha Road, Opp. Police Station, Adimali, Kerala</p>
-        <p><strong>Hours:</strong> Mon – Sat, 9:30 AM – 7:00 PM</p>
-        <p><strong>Phone / WhatsApp:</strong> <a href="tel:+917356738601">+91 73567 38601</a></p>
-        <div class="contact-links">
-          <a href="https://maps.app.goo.gl/4jEcpfCuLtAKkgKNA?g_st=ic" target="_blank" class="btn">Get Directions</a>
-          <button onclick="if(navigator.share){navigator.share({title:'MINUKK Bridal Studio',url:'https://minukkstudio.github.io/'})}else{window.open('https://wa.me/?text=https://minukkstudio.github.io/')}" class="btn-outline">Share Website</button>
-        </div>
-      </div>
+    <div class="col rv d3">
+      <h4>Hours</h4>
+      <p>Mon – Sat<br>9:30 AM – 7:00 PM</p>
+      <h4 style="margin-top:24px">Contact</h4>
+      <a href="tel:+917356738601">+91 73567 38601</a>
+      <a href="https://instagram.com/minukk___" target="_blank" rel="noopener">@minukk___</a>
+      <a href="#" id="shareBtn">Share this website ↗</a>
     </div>
-  </section>
+  </div>
+  <div class="giant" aria-hidden="true">MINUKK</div>
+  <div class="foot"><span>© 2026 MINUKK Bridal Rentals &amp; Makeover Studio</span><span>Adimali, Kerala</span></div>
+</footer>
 
-  <footer>
-    &copy; 2026 MINUKK Bridal Rentals &amp; Makeover Studio &bull; Adimali, Kerala
-  </footer>
+<a class="wa-float wa-link" data-msg="Hi MINUKK, I have a question." href="https://wa.me/917356738601" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>
+</a>
+<div class="toast" id="toast">Link copied!</div>
 
-  <script>
-    const seamTrack = document.getElementById('seamTrack');
-    const seamTop = document.getElementById('seamTop');
-    const seamBot = document.getElementById('seamBot');
+<script>
+(function(){
+  document.querySelectorAll('.wa-link').forEach(function(a){
+    var m = a.getAttribute('data-msg');
+    if(m) a.href = 'https://wa.me/917356738601?text=' + encodeURIComponent(m);
+    a.target = '_blank'; a.rel = 'noopener';
+  });
 
-    function updateSeam() {
-      const rect = seamTrack.getBoundingClientRect();
-      const total = seamTrack.offsetHeight - window.innerHeight;
-      const p = Math.min(1, Math.max(0, -rect.top / total));
-      seamTop.style.transform = `translateY(${-p * 100}%)`;
-      seamBot.style.transform = `translateY(${p * 100}%)`;
+  var nav = document.getElementById('nav');
+  var story = document.querySelector('.story');
+  var imgs = story.querySelectorAll('.story-img');
+  var steps = story.querySelectorAll('.story-step');
+  var bar = document.getElementById('storyBar');
+  var count = document.getElementById('storyCount');
+  var title = document.getElementById('storyTitle');
+  var n = steps.length, current = -1;
+
+  function onScroll(){
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+    var r = story.getBoundingClientRect();
+    var total = story.offsetHeight - window.innerHeight;
+    var p = Math.min(1, Math.max(0, -r.top / total));
+    var idx = Math.min(n - 1, Math.floor(p * n));
+    bar.style.width = (p * 100) + '%';
+    title.style.opacity = Math.max(0, 1 - p * 5);
+    if(idx !== current){
+      current = idx;
+      imgs.forEach(function(el,i){ el.classList.toggle('active', i === idx); });
+      steps.forEach(function(el,i){ el.classList.toggle('active', i === idx); });
+      count.textContent = '0' + (idx + 1) + ' / 0' + n;
     }
+    var local = (p * n) - idx;
+    imgs[idx].querySelector('img').style.transform = 'scale(' + (1.18 - local * 0.14) + ')';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
 
-    window.addEventListener('scroll', () => requestAnimationFrame(updateSeam), { passive: true });
-    updateSeam();
-  </script>
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
+  }, {threshold:.15});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
 
+  var toast = document.getElementById('toast');
+  document.getElementById('shareBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    var data = {title:'MINUKK Bridal Studio', text:'Bridal rentals & makeovers in Adimali', url: location.href};
+    if(navigator.share){ navigator.share(data).catch(function(){}); }
+    else if(navigator.clipboard){ navigator.clipboard.writeText(location.href).then(function(){
+      toast.classList.add('on'); setTimeout(function(){ toast.classList.remove('on'); }, 1800);
+    }); }
+  });
+})();
+</script>
 </body>
 </html>
